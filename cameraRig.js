@@ -4,8 +4,8 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, damp } from '../core/utils.js';
-import { getSettings } from '../core/settings.js';
+import { clamp, lerp, damp } from 'utils.js';
+import { getSettings } from 'settings.js';
 
 export const CAMERA_MODES = ['chase', 'close', 'hood', 'cockpit', 'cinematic'];
 export const CAMERA_LABELS = {
