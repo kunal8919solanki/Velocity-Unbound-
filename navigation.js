@@ -3,8 +3,8 @@
 //  Road graph, A* routing, minimap + full-map rendering
 // ============================================================
 
-import { clamp, lerp } from '../core/utils.js';
-import { WORLD_SIZE, HALF_SIZE } from '../worlds/maps.js';
+import { clamp, lerp } from 'utils.js';
+import { WORLD_SIZE, HALF_SIZE } from 'maps.js';
 
 export class Navigation {
   constructor(world) {
