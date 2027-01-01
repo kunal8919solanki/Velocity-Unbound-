@@ -1,23 +1,23 @@
 import * as THREE from 'three';
 import * as CANNON from 'cannon-es';
-import { initInput, InputState } from './core/input.js';
-import { getSave, writeSave, updateSave, addCredits, spendCredits, unlockVehicle, isUnlocked, getCustomization, setCustomization, markDiscovered, isDiscovered, recordStat } from './core/saveSystem.js';
-import { getSettings, saveSettings, setSetting, applyQualityPreset, resetSettings, QUALITY_PRESETS } from './core/settings.js';
-import { audio } from './systems/audio.js';
-import { createSky } from './systems/sky.js';
-import { DayNightSystem } from './systems/dayNight.js';
-import { WeatherSystem } from './systems/weather.js';
-import { CameraRig } from './systems/cameraRig.js';
-import { Navigation } from './systems/navigation.js';
-import { MissionRunner } from './systems/career.js';
-import { World } from './worlds/world.js';
-import { UI } from './ui/ui.js';
-import { HUD } from './ui/hud.js';
-import { createWorldSelectScreen } from './screens/worldSelect.js';
-import { createGameplayScreen } from './screens/gameplay.js';
-import { VEHICLE_SPECS, VEHICLE_BY_ID } from './vehicles/vehicleSpecs.js';
-import { WORLD_SIZE, HALF_SIZE, MAPS, MAP_BY_ID, getMap } from './worlds/maps.js';
-import { Vehicle } from './vehicles/vehicle.js';
+import { initInput, InputState } from 'input.js';
+import { getSave, writeSave, updateSave, addCredits, spendCredits, unlockVehicle, isUnlocked, getCustomization, setCustomization, markDiscovered, isDiscovered, recordStat } from 'saveSystem.js';
+import { getSettings, saveSettings, setSetting, applyQualityPreset, resetSettings, QUALITY_PRESETS } from 'settings.js';
+import { audio } from 'audio.js';
+import { createSky } from 'sky.js';
+import { DayNightSystem } from 'dayNight.js';
+import { WeatherSystem } from 'weather.js';
+import { CameraRig } from 'cameraRig.js';
+import { Navigation } from 'navigation.js';
+import { MissionRunner } from 'career.js';
+import { World } from 'world.js';
+import { UI } from 'ui.js';
+import { HUD } from 'hud.js';
+import { createWorldSelectScreen } from 'worldSelect.js';
+import { createGameplayScreen } from 'gameplay.js';
+import { VEHICLE_SPECS, VEHICLE_BY_ID } from 'vehicleSpecs.js';
+import { WORLD_SIZE, HALF_SIZE, MAPS, MAP_BY_ID, getMap } from 'maps.js';
+import { Vehicle } from 'vehicle.js';
 
 // ———————————————————————————————————————————————————————————————————————————————————————————————————————
 // SCREEN ENUMS
