@@ -3,7 +3,7 @@
 //  Persistent settings store + quality presets
 // ============================================================
 
-import { getSave, writeSave } from './saveSystem.js';
+import { getSave, writeSave } from 'saveSystem.js';
 
 export const QUALITY_PRESETS = {
   low: {
