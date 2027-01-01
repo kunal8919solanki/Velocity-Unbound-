@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, smoothstep } from '../core/utils.js';
+import { clamp, lerp, smoothstep } from 'utils.js';
 
 const C = (hex) => new THREE.Color(hex);
 
