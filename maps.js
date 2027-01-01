@@ -3,7 +3,7 @@
 //  Five open-world map definitions
 // ============================================================
 
-import { rand, randRange, TAU, clamp, lerp, fbm2 } from '../core/utils.js';
+import { rand, randRange, TAU, clamp, lerp, fbm2 } from 'utils.js';
 
 export const WORLD_SIZE = 2400;
 export const HALF_SIZE = WORLD_SIZE / 2;
