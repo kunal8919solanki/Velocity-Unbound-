@@ -4,8 +4,8 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, rand, randRange, fmtTime } from '../core/utils.js';
-import { getSave, updateSave, addCredits } from '../core/saveSystem.js';
+import { clamp, rand, randRange, fmtTime } from 'utils.js';
+import { getSave, updateSave, addCredits } from 'saveSystem.js';
 
 // ---------- Career mission definitions ----------
 export const CAREER_MISSIONS = [
