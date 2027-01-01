@@ -3,7 +3,7 @@
 //  Screen manager, toasts, loading screen, DOM helpers
 // ============================================================
 
-import { audio } from '../systems/audio.js';
+import { audio } from 'audio.js';
 
 export const UI = {
   root: null,
