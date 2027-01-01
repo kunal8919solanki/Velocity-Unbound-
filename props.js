@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, rand, randRange, pick, TAU } from '../core/utils.js';
+import { clamp, lerp, rand, randRange, pick, TAU } from 'utils.js';
 
 // ---------- Instancing helper ----------
 export class PropBuilder {
