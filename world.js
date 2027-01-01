@@ -5,13 +5,13 @@
 
 import * as THREE from 'three';
 import * as CANNON from 'cannon-es';
-import { HeightGrid, buildTerrainMesh, makeTerrainFn } from './terrain.js';
-import { RoadNetwork, buildRoadMeshes } from './roads.js';
+import { HeightGrid, buildTerrainMesh, makeTerrainFn } from 'terrain.js';
+import { RoadNetwork, buildRoadMeshes } from 'roads.js';
 import { PropBuilder, placeBuildings, placeVegetation, placeRocks, placeStreetLights, placeBridges, placeScatter } from './props.js';
-import { createWater } from './water.js';
-import { getSurfaceTexture } from '../core/textures.js';
-import { clamp, rand, lerp } from '../core/utils.js';
-import { WORLD_SIZE, HALF_SIZE } from './maps.js';
+import { createWater } from 'water.js';
+import { getSurfaceTexture } from 'textures.js';
+import { clamp, rand, lerp } from 'utils.js';
+import { WORLD_SIZE, HALF_SIZE } from 'maps.js';
 
 const GRID = 288;
 
