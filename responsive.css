@@ -1,0 +1,123 @@
+/* ============ RESPONSIVE ============ */
+
+/* Tablet / small desktop */
+@media (max-width: 1024px) {
+  .garage-car-info { width: min(260px, 34vw); }
+  .garage-actions { width: min(180px, 34vw); }
+  .world-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+}
+
+/* Mobile portrait & small screens */
+@media (max-width: 760px) {
+  .menu-body { flex-direction: column; align-items: stretch; gap: 14px; padding-bottom: calc(20px + var(--safe-b)); }
+  .menu-nav { width: 100%; gap: 7px; }
+  .menu-item { padding: 12px 16px; font-size: 13.5px; }
+  .menu-item.primary-item { font-size: 15px; }
+  .menu-side { flex-direction: row; align-items: stretch; max-width: none; width: 100%; }
+  .menu-stat { flex: 1 1 0; min-width: 0; padding: 9px 11px; }
+  .menu-stat .v { font-size: 16px; }
+  .menu-brand { padding: calc(20px + var(--safe-t)) 20px 0 20px; }
+  .menu-brand .tagline { font-size: 10px; letter-spacing: 0.22em; }
+  .menu-vignette { background: linear-gradient(0deg, rgba(3,6,11,0.94) 0%, rgba(3,6,11,0.6) 45%, rgba(3,6,11,0.15) 100%); }
+  .menu-footer { display: none; }
+
+  .topbar { padding: calc(10px + var(--safe-t)) 14px 10px 14px; }
+  .topbar h2 { font-size: 17px; }
+
+  .world-grid { grid-template-columns: 1fr; gap: 12px; }
+  .world-card .thumb { height: 116px; }
+  .car-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
+  .car-card { padding: 11px; }
+  .car-card .swatch { height: 58px; }
+
+  .settings-row { flex-direction: column; align-items: stretch; gap: 8px; }
+  .settings-row .ctrl { max-width: none; }
+  .settings-group { padding: 14px; }
+
+  .mission { flex-wrap: wrap; gap: 11px; padding: 13px; }
+  .mission .m-act { width: 100%; }
+  .mission .m-act .btn { width: 100%; }
+
+  /* Garage on mobile: stack info above, actions below */
+  .garage-car-info {
+    left: 14px; right: 14px; top: calc(64px + var(--safe-t)); transform: none;
+    width: auto; gap: 7px;
+  }
+  .garage-car-info .g-name { font-size: 21px; }
+  .garage-car-info .g-desc { display: none; }
+  .garage-car-info .g-stats { flex-direction: row; gap: 10px; }
+  .garage-car-info .g-stats .stat-row { flex: 1 1 0; flex-direction: column; align-items: stretch; gap: 4px; }
+  .garage-car-info .g-stats .stat-row .num { width: auto; text-align: left; font-size: 11px; }
+  .garage-actions {
+    right: 14px; left: 14px; top: auto; bottom: calc(78px + var(--safe-b));
+    transform: none; width: auto; flex-direction: row; flex-wrap: wrap; gap: 7px;
+  }
+  .garage-actions .btn { flex: 1 1 30%; width: auto; justify-content: center; padding: 10px 8px; font-size: 10.5px; }
+  .garage-bottom { bottom: calc(14px + var(--safe-b)); padding: 7px 9px; gap: 6px; }
+  .garage-bottom .btn { padding: 9px 10px; font-size: 10.5px; }
+  .garage-hint { display: none; }
+  .customize-panel { right: 10px; left: 10px; width: auto; top: auto; bottom: calc(10px + var(--safe-b)); height: min(62vh, 460px); transform: translateY(120%); }
+  .customize-panel.open { transform: none; }
+
+  /* HUD */
+  .speedo { width: 128px; height: 128px; }
+  .speedo .sp-val { font-size: 30px; }
+  .speedo .sp-gear { bottom: 20px; font-size: 12px; }
+  .hud-cluster { right: 12px; bottom: calc(12px + var(--safe-b)); }
+  .hud-side { display: none; }
+  .hud-bottomleft { left: 12px; bottom: calc(12px + var(--safe-b)); }
+  .hud-veh .vn { font-size: 12px; }
+  #minimap { width: 104px; height: 104px; }
+  .hud-chip { padding: 6px 10px; font-size: 10px; }
+  .hud-objective { max-width: 66vw; top: calc(56px + var(--safe-t)); }
+  .obj-card { padding: 7px 12px; }
+  .obj-card .od { font-size: 11.5px; }
+  .obj-timer { font-size: 17px; }
+  .map-wrap { flex-direction: column; }
+  #map-canvas { width: min(88vw, 62vh); height: min(88vw, 62vh); }
+  .map-legend { flex-direction: row; flex-wrap: wrap; max-width: none; justify-content: center; }
+}
+
+/* Landscape phones: compact HUD + controls */
+@media (max-height: 520px) and (orientation: landscape) {
+  .menu-brand { padding-top: calc(14px + var(--safe-t)); }
+  .menu-brand .logo { font-size: 34px; }
+  .menu-brand .tagline { display: none; }
+  .menu-body { padding-bottom: calc(14px + var(--safe-b)); }
+  .menu-nav { width: min(280px, 50vw); gap: 5px; }
+  .menu-item { padding: 9px 14px; font-size: 12px; }
+  .menu-item.primary-item { font-size: 13px; }
+  .menu-side { max-width: 200px; }
+  .menu-stat { min-width: 150px; padding: 8px 12px; }
+  .menu-stat .v { font-size: 15px; }
+  .speedo { width: 118px; height: 118px; }
+  .speedo .sp-val { font-size: 27px; }
+  .hud-cluster { bottom: calc(10px + var(--safe-b)); right: 12px; }
+  .hud-side { display: none; }
+  .hud-bottomleft { bottom: calc(10px + var(--safe-b)); left: 12px; }
+  .tc-btn { width: 62px; height: 62px; font-size: 20px; }
+  .tc-btn.big { width: 74px; height: 74px; font-size: 23px; }
+  .tc-btn.small { width: 50px; height: 50px; font-size: 15px; }
+  .garage-car-info { top: calc(54px + var(--safe-t)); }
+  .garage-car-info .g-name { font-size: 18px; }
+  .garage-actions { bottom: calc(64px + var(--safe-b)); }
+  .garage-actions .btn { padding: 8px 8px; font-size: 10px; }
+  .customize-panel { height: min(74vh, 340px); }
+  .topbar h2 { font-size: 16px; }
+}
+
+/* Touch device: bigger targets */
+@media (hover: none) and (pointer: coarse) {
+  .btn { padding: 15px 22px; }
+  .btn.sm { padding: 11px 15px; }
+  .seg button { padding: 13px 12px; }
+  .menu-item { padding: 16px 20px; }
+  .opt-btn { padding: 14px 15px; }
+  .swatch-btn { min-height: 44px; }
+}
+
+/* Very wide */
+@media (min-width: 1600px) {
+  .world-grid { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+  .car-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+}
