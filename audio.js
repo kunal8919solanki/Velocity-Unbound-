@@ -3,8 +3,8 @@
 //  Fully procedural WebAudio engine, tyres, ambience and UI
 // ============================================================
 
-import { clamp } from 'utils.js';
-import { getSettings } from 'settings.js';
+import { clamp } from './utils.js';
+import { getSettings } from './settings.js';
 
 export class AudioSystem {
   constructor() {

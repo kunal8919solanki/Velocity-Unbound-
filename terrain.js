@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, smoothstep, fbm2, ridged2, valueNoise2 } from 'utils.js';
+import { clamp, lerp, smoothstep, fbm2, ridged2, valueNoise2 } from './utils.js';
 
 export class HeightGrid {
   constructor(size, worldSize) {

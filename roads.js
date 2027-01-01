@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, resamplePath, smoothPath, closestOnSegment } from 'utils.js';
+import { clamp, lerp, resamplePath, smoothPath, closestOnSegment } from './utils.js';
 
 export class RoadNetwork {
   constructor(grid, opts = {}) {

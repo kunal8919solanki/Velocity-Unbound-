@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { getGraphicsConfig, getSettings } from 'settings.js';
+import { getGraphicsConfig, getSettings } from './settings.js';
 
 export class Engine {
   constructor(canvas) {

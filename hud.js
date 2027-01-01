@@ -3,13 +3,13 @@
 //  Driving HUD: speedo, minimap, gauges, touch controls
 // ============================================================
 
-import { h, UI, clear } from 'ui.js';
-import { setTouch, InputState } from 'input.js';
-import { getSettings, setSetting } from 'settings.js';
-import { audio } from 'audio.js';
-import { WEATHER_TYPES } from 'weather.js';
-import { timeOfDayLabel, formatHour } from 'dayNight.js';
-import { clamp } from 'utils.js';
+import { h, UI, clear } from './ui.js';
+import { setTouch, InputState } from './input.js';
+import { getSettings, setSetting } from './settings.js';
+import { audio } from './audio.js';
+import { WEATHER_TYPES } from './weather.js';
+import { timeOfDayLabel, formatHour } from './dayNight.js';
+import { clamp } from './utils.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 

@@ -1,16 +1,16 @@
 import * as THREE from 'three';
 import * as CANNON from 'cannon-es';
-import { initInput, InputState } from 'input.js';
-import { VEHICLE_SPECS, VEHICLE_BY_ID } from 'vehicleSpecs.js';
-import { World } from 'world.js';
-import { CameraRig } from 'cameraRig.js';
-import { DayNightSystem } from 'dayNight.js';
-import { WeatherSystem } from 'weather.js';
-import { HUD } from 'hud.js';
-import { audio } from 'audio.js';
-import { MissionRunner } from 'career.js';
-import { h, UI, clear } from 'ui.js';
-import { WORLD_SIZE, HALF_SIZE } from 'maps.js';
+import { initInput, InputState } from './input.js';
+import { VEHICLE_SPECS, VEHICLE_BY_ID } from './vehicleSpecs.js';
+import { World } from './world.js';
+import { CameraRig } from './cameraRig.js';
+import { DayNightSystem } from './dayNight.js';
+import { WeatherSystem } from './weather.js';
+import { HUD } from './hud.js';
+import { audio } from './audio.js';
+import { MissionRunner } from './career.js';
+import { h, UI, clear } from './ui.js';
+import { WORLD_SIZE, HALF_SIZE } from './maps.js';
 
 export function createGameplayScreen(onBack, mapId, vehicleId) {
     // --- THREE.js setup ---

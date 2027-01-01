@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { clamp, lerp, damp, rand } from 'utils.js';
+import { clamp, lerp, damp, rand } from './utils.js';
 
 export const WEATHER_TYPES = {
   clear: {
