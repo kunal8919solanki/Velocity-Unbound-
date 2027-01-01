@@ -4,7 +4,7 @@
 // ============================================================
 
 import * as THREE from 'three';
-import { valueNoise2, fbm2, clamp, rand } from './utils.js';
+import { valueNoise2, fbm2, clamp, rand } from 'utils.js';
 
 const cache = new Map();
 
