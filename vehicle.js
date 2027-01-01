@@ -5,9 +5,9 @@
 
 import * as CANNON from 'cannon-es';
 import * as THREE from 'three';
-import { clamp, lerp } from '../core/utils.js';
-import { computeFinalDrive } from './vehicleSpecs.js';
-import { buildCarModel, applyPaint, applyGlassTint, applyHeadlightColor, disposeCarModel } from './carModels.js';
+import { clamp, lerp } from 'utils.js';
+import { computeFinalDrive } from 'vehicleSpecs.js';
+import { buildCarModel, applyPaint, applyGlassTint, applyHeadlightColor, disposeCarModel } from 'carModels.js';
 
 // Surface grip multipliers (1.0 = dry asphalt)
 export const SURFACE_GRIP = {
