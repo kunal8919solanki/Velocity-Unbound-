@@ -1,8 +1,8 @@
-import { MAPS, MAP_BY_ID, getMap, WORLD_SIZE } from '../worlds/maps.js';
-import { WeatherSystem } from '../systems/weather.js';
-import { DayNightSystem } from '../systems/dayNight.js';
-import { VEHICLE_SPECS, VEHICLE_BY_ID } from '../vehicles/vehicleSpecs.js';
-import { h, UI, clear } from '../ui/ui.js';
+import { MAPS, MAP_BY_ID, getMap, WORLD_SIZE } from 'maps.js';
+import { WeatherSystem } from 'weather.js';
+import { DayNightSystem } from 'dayNight.js';
+import { VEHICLE_SPECS, VEHICLE_BY_ID } from 'vehicleSpecs.js';
+import { h, UI, clear } from 'ui.js';
 
 export function createWorldSelectScreen(onSelect, onBack) {
     const overlay = document.createElement('div');
